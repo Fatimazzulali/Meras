@@ -1,0 +1,6 @@
+{
+  "name": "مِراس | نحو أثر ممتد",
+  "description": "منظومة تطوع ذكية تفاعلية تحوّل التجارب التطوعية إلى مهارات موثقة وفرص مهنية حقيقية عبر التحديات والأوسمة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
